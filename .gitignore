@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+.venv/
+venv/
+env/
+
+.env
+.env.*
+!.env.example
+
+.modal/
+.modal.toml
+
+*.log

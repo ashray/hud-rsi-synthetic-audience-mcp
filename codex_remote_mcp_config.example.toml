@@ -1,0 +1,7 @@
+[mcp_servers.synthetic-audience-remote-keyed]
+enabled = true
+url = "https://ashraymalhotra1--synthetic-audience-mcp-keyed-mcp-app.modal.run/mcp"
+
+[mcp_servers.synthetic-audience-remote-safe]
+enabled = true
+url = "https://ashraymalhotra1--synthetic-audience-mcp-mcp-app.modal.run/mcp"
